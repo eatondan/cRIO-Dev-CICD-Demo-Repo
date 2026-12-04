@@ -1,0 +1,10 @@
+{
+  "platform": "linux",
+  "files": [
+    {
+      "file": "Source/FPGA/Fpga.Main.vi",
+      "type": "added",
+      "report": "Source-FPGA-Fpga.Main.vi/index.html"
+    }
+  ]
+}

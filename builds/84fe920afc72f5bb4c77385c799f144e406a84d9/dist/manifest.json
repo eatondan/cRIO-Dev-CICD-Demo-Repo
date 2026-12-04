@@ -1,0 +1,12 @@
+{
+    "repo":  "eatondan/cRIO-Dev-CICD-Demo-Repo",
+    "sha":  "84fe920afc72f5bb4c77385c799f144e406a84d9",
+    "ref":  "refs/heads/main",
+    "platform":  "windows",
+    "arch":  "AMD64",
+    "labview_version":  "LabVIEW 2026",
+    "built_at":  "2026-12-04T18:57:17Z",
+    "specs":  [
+
+              ]
+}

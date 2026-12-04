@@ -1,0 +1,30 @@
+LabVIEWCLI started logging in file:  /tmp/lvtemporary_81535.log
+Using LabVIEW: "/usr/local/natinst/LabVIEW-2026-64/labviewprofull"
+LabVIEW launched successfully.
+Connection established with LabVIEW at port number 3363.
+
+Operation output: 
+#### Starting Mass Compile: Fri, Dec 04, 2026 06:42:29 PM
+  Directory: "/workspace"
+/workspace/.github/labview/PrintToSingleFileHtml/PrintToSingleFileHtml.lvclass (PrintToSingleFileHtml.lvclass)
+    - The class expected to be at "/workspace/.github/labview/CoreOperation/CoreOperation.lvclass" was loaded from "/usr/local/natinst/share/nilvcli/Operations/CoreOperation/CoreOperation.lvclass".
+Search failed to find "LV AI Core.lvlib:XML generator.vi" previously from "/workspace/.github/labview/toimages/_ni/labview/lvctl/vis/LV AI Core/XML generator.vi"  +=+   Caller: "VI to XML.vi"
+  ### Bad VI:    "VI to XML.vi"	Path="/workspace/.github/labview/toimages/_ni/labview/lvctl/vis/VI to XML.vi" 
+Search failed to find "LV AI Core.lvlib:VI generator.vi" previously from "/workspace/.github/labview/toimages/_ni/labview/lvctl/vis/LV AI Core/VI generator.vi"  +=+   Caller: "XML to VI.vi"
+  ### Bad VI:    "XML to VI.vi"	Path="/workspace/.github/labview/toimages/_ni/labview/lvctl/vis/XML to VI.vi" 
+Search failed to find "niFpgaContainer.xnode" previously from "/<vilib>/rvi/DataTransferAndStorage/Container/XNode/niFpgaContainer.xnode"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "EIONode.xnode" previously from "/<vilib>/eio/EIONode/EIONode.xnode"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niFpgaCriticalErrorInLSC.vi" previously from "/<vilib>/rvi/Emulation/niFpgaCriticalErrorInLSC.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niFpgaRandomDataHandleErrors.vi" previously from "/<vilib>/rvi/interface/RandomDataEmulation/niFpgaRandomDataHandleErrors.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niEioResolveVilibRelativePath.vi" previously from "/<vilib>/eio/utilities/niEioResolveVilibRelativePath.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "nirviEmuTemplateMethod_errors.vi" previously from "/<vilib>/rvi/eio/common/nirviEmuTemplateMethod_errors.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niFpgaEmulationReportErrorSimple.vi" previously from "/<vilib>/rvi/Emulation/niFpgaEmulationReportErrorSimple.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niFpgaSctlEmulationGetInTimedLoop.vi" previously from "/<vilib>/rvi/Emulation/niFpgaSctlEmulationGetInTimedLoop.vi"  +=+   Caller: "Fpga.Main.vi"
+Search failed to find "niFpgaGetClockAttributes.vi" previously from "/<vilib>/rvi/Emulation/niFpgaGetClockAttributes.vi"  +=+   Caller: "Fpga.Main.vi"
+  ### Bad VI:    "Fpga.Main.vi"	Path="/workspace/Source/FPGA/Fpga.Main.vi" 
+/workspace/Source/FPGA/Fpga.Main.vi (Fpga.Main.vi)
+    NI LabVIEW FPGA Module support for LabVIEW 2026 is missing and is referenced by the following VIs:
+#### Finished Mass Compile: Fri, Dec 04, 2026 06:42:33 PM
+
+MassCompile operation failed.
+

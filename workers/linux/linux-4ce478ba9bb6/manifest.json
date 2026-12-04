@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "platform": "linux",
+  "version": "linux-4ce478ba9bb6",
+  "labview_version": "2026",
+  "base_image": "ghcr.io/elijah286/labview-ci-with-containers-labview:linux-2026",
+  "base_digest": "sha256:5f29fff95ef4c8bef793a0d571b7fb40e0c5a5e9807532a785c801acb0e75226",
+  "seed_image": "",
+  "seed_digest": "",
+  "worker_layer": "",
+  "copied_from_base": false,
+  "image_ref": "ghcr.io/eatondan/crio-dev-cicd-demo-repo-labview:linux-4ce478ba9bb6",
+  "build_date": "2026-12-04T18:13:49Z",
+  "git_sha": "814edba239921095582dfd585da1ca44f3ac55cb",
+  "run_url": "https://github.com/eatondan/cRIO-Dev-CICD-Demo-Repo/actions/runs/47395406635",
+  "vipc": [],
+  "vipm_raw": "",
+  "vipm_packages": [],
+  "nipkg_raw": "",
+  "nipkg_packages": []
+}

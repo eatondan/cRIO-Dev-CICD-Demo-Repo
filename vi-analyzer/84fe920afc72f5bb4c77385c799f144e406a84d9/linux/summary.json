@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "sha": "84fe920afc72f5bb4c77385c799f144e406a84d9",
+    "short": "84fe920",
+    "platform": "linux",
+    "repo": "eatondan/cRIO-Dev-CICD-Demo-Repo",
+    "pages_url": "https://eatondan.github.io/cRIO-Dev-CICD-Demo-Repo",
+    "pages_base": "../../..",
+    "commit": {
+      "message": "Added Data Acquisition to FPGA.",
+      "author": "Daniel Eaton",
+      "date": "2026-12-04T13:39:10-05:00"
+    },
+    "generated_utc": "2026-12-04 18:44 UTC",
+    "analysis_date": "Friday, December 04, 2026 06:44:45 PM",
+    "duration": "00:00:38.09"
+  },
+  "summary": {
+    "vis_analyzed": 19,
+    "tests_run": 1975,
+    "passed": 1841,
+    "failed": 134,
+    "skipped": 0,
+    "findings": 9,
+    "vis_with_findings": 1
+  },
+  "errors": {
+    "vi_not_loadable": 0,
+    "test_not_loadable": 0,
+    "test_not_runnable": 0,
+    "test_error_out": 1
+  },
+  "rule_counts": [
+    {
+      "test": "Array Constant Style",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Arrays and Strings in Loops",
+      "severity": "performance",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Auto Error Handling Enabled",
+      "severity": "correctness",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Broken VI",
+      "severity": "correctness",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Default Icon",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Enabled Debugging",
+      "severity": "performance",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Panel Size and Position",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "VI Documentation",
+      "severity": "documentation",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Wait in While Loop",
+      "severity": "correctness",
+      "count": 1,
+      "vi_count": 1
+    }
+  ]
+}
